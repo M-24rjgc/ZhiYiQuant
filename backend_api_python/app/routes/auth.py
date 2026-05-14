@@ -18,7 +18,7 @@ def _userinfo_payload(user: dict) -> dict:
         "id": user.get("id"),
         "username": user.get("username"),
         "nickname": user.get("nickname") or user.get("username") or "Owner",
-        "avatar": user.get("avatar") or "/avatar2.jpg",
+        "avatar": user.get("avatar") or "/brand-mark.png",
         "email": user.get("email") or "",
     }
 

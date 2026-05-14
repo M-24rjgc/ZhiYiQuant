@@ -251,6 +251,29 @@
     border-bottom: 1px solid #e8e8e8 !important;
     color: rgba(0, 0, 0, 0.85) !important;
   }
+
+  .ant-menu-inline .ant-menu-item::after,
+  .ant-menu-vertical .ant-menu-item::after,
+  .ant-menu-vertical-left .ant-menu-item::after {
+    display: none !important;
+    border-right: 0 !important;
+  }
+
+  .ant-menu-light .ant-menu-item-selected {
+    background: rgba(15, 143, 99, 0.12) !important;
+    color: #0f8f63 !important;
+  }
+
+  .ant-menu-light .ant-menu-item-selected > a,
+  .ant-menu-light .ant-menu-item-selected .anticon {
+    color: #0f8f63 !important;
+  }
+
+  .ant-menu-light .ant-menu-item:hover,
+  .ant-menu-light .ant-menu-item-active,
+  .ant-menu-light .ant-menu-submenu-active {
+    color: #0f8f63 !important;
+  }
 }
 
 /* ========== 全局布局主题适配 - 强化覆盖 ========== */
@@ -420,4 +443,3 @@
     }
   }
 }
-

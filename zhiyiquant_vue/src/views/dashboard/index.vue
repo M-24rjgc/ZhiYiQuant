@@ -1378,28 +1378,28 @@ export default {
       // Modern gradient colors
       const colors = [
         new echarts.graphic.LinearGradient(0, 0, 1, 1, [
-          { offset: 0, color: '#3b82f6' },
-          { offset: 1, color: '#1d4ed8' }
+          { offset: 0, color: '#e33b36' },
+          { offset: 1, color: '#9f1717' }
         ]),
         new echarts.graphic.LinearGradient(0, 0, 1, 1, [
-          { offset: 0, color: '#8b5cf6' },
-          { offset: 1, color: '#6d28d9' }
+          { offset: 0, color: '#14b87a' },
+          { offset: 1, color: '#0f7a53' }
         ]),
         new echarts.graphic.LinearGradient(0, 0, 1, 1, [
-          { offset: 0, color: '#10b981' },
-          { offset: 1, color: '#059669' }
+          { offset: 0, color: '#f2b43c' },
+          { offset: 1, color: '#c47612' }
         ]),
         new echarts.graphic.LinearGradient(0, 0, 1, 1, [
-          { offset: 0, color: '#f59e0b' },
-          { offset: 1, color: '#d97706' }
+          { offset: 0, color: '#0e8f63' },
+          { offset: 1, color: '#07583f' }
         ]),
         new echarts.graphic.LinearGradient(0, 0, 1, 1, [
-          { offset: 0, color: '#ec4899' },
-          { offset: 1, color: '#be185d' }
+          { offset: 0, color: '#f05f4b' },
+          { offset: 1, color: '#c12b25' }
         ]),
         new echarts.graphic.LinearGradient(0, 0, 1, 1, [
-          { offset: 0, color: '#06b6d4' },
-          { offset: 1, color: '#0891b2' }
+          { offset: 0, color: '#7c5b20' },
+          { offset: 1, color: '#49360f' }
         ])
       ]
 
@@ -1695,8 +1695,8 @@ export default {
             itemStyle: {
               borderRadius: [3, 3, 0, 0],
               color: new echarts.graphic.LinearGradient(0, 0, 0, 1, [
-                { offset: 0, color: '#60a5fa' },
-                { offset: 1, color: '#3b82f6' }
+                { offset: 0, color: '#34d399' },
+                { offset: 1, color: '#0f8f63' }
               ])
             }
           },
@@ -1741,8 +1741,8 @@ export default {
 @green-light: #34d399;
 @red: #ef4444;
 @red-light: #f87171;
-@blue: #3b82f6;
-@purple: #8b5cf6;
+@blue: #0f8f63;
+@purple: #d93a32;
 @amber: #f59e0b;
 @cyan: #06b6d4;
 
@@ -1905,7 +1905,7 @@ export default {
       right: -50%;
       width: 100%;
       height: 100%;
-      background: radial-gradient(circle, rgba(59, 130, 246, 0.15) 0%, transparent 70%);
+      background: radial-gradient(circle, rgba(227, 58, 54, 0.16) 0%, rgba(15, 143, 99, 0.14) 42%, transparent 72%);
       pointer-events: none;
     }
 
@@ -1979,7 +1979,7 @@ export default {
 
     // Primary card with gradient
     &.kpi-primary {
-      background: linear-gradient(135deg, #1e40af 0%, #3b82f6 50%, #60a5fa 100%);
+      background: linear-gradient(135deg, #a71919 0%, #e33b36 44%, #0f8f63 100%);
       border: none;
 
       .kpi-icon {
@@ -2034,7 +2034,7 @@ export default {
     }
 
     &.kpi-trades {
-      .kpi-icon { background: rgba(6, 182, 212, 0.1); color: @cyan; }
+      .kpi-icon { background: rgba(217, 119, 6, 0.1); color: @amber; }
     }
 
     &.kpi-strategies {
@@ -2099,7 +2099,7 @@ export default {
           border-radius: 2px;
 
           &.bar { background: linear-gradient(180deg, @green-light, @green); }
-          &.line { background: linear-gradient(90deg, @blue, @purple); }
+          &.line { background: linear-gradient(90deg, @red, @green); }
           &.loss { background: @red; }
           &.profit { background: @green; }
         }
@@ -2339,7 +2339,7 @@ export default {
 
       &.rank-top {
         border-color: transparent;
-        background: linear-gradient(135deg, rgba(59, 130, 246, 0.08) 0%, rgba(139, 92, 246, 0.08) 100%);
+        background: linear-gradient(135deg, rgba(227, 58, 54, 0.08) 0%, rgba(15, 143, 99, 0.1) 100%);
       }
 
       .rank-badge {

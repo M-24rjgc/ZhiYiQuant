@@ -16,6 +16,11 @@ import {
 } from '@/store/mutation-types'
 import { loadLanguageAsync } from '@/locales'
 
+const BRAND_PRIMARY = '#0F8F63'
+const LEGACY_PRIMARY_COLORS = ['#13C2C2', '#1890FF', '#1890ff']
+const storedPrimaryColor = storage.get(TOGGLE_COLOR, BRAND_PRIMARY)
+const initialPrimaryColor = LEGACY_PRIMARY_COLORS.includes(storedPrimaryColor) ? BRAND_PRIMARY : storedPrimaryColor
+
 const app = {
   state: {
     sideCollapsed: false,
@@ -26,7 +31,7 @@ const app = {
     fixedHeader: false,
     fixedSidebar: false,
     autoHideHeader: false,
-    color: storage.get(TOGGLE_COLOR, '#13C2C2'), // 从 localStorage 读取主题色，默认 '#13C2C2'
+    color: initialPrimaryColor, // 从 localStorage 读取主题色，旧青蓝主题自动迁移到股票绿
     weak: false,
     multiTab: true,
     lang: 'zh-CN',

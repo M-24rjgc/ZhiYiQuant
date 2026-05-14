@@ -2,7 +2,7 @@ export const PYTHON_API_BASE_URL = process.env.VUE_APP_PYTHON_API_BASE_URL || 'h
 
 export default {
   navTheme: 'light',
-  primaryColor: '#13C2C2',
+  primaryColor: '#0F8F63',
   layout: 'sidemenu',
   contentWidth: 'Fluid',
   fixedHeader: true,

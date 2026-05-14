@@ -67,7 +67,7 @@ const user = {
             commit('SET_TOKEN', token)
             commit('SET_INFO', info)
             commit('SET_NAME', { name: info.nickname || info.username || 'Owner', welcome: welcome() })
-            commit('SET_AVATAR', info.avatar || '/avatar2.jpg')
+            commit('SET_AVATAR', info.avatar || '/brand-mark.png')
             commit('SET_ROLES', DESKTOP_ROLE)
 
             dispatch('ResetRoutes')
@@ -86,7 +86,7 @@ const user = {
             const info = res.data
             commit('SET_INFO', info)
             commit('SET_NAME', { name: info.nickname || info.username || 'Owner', welcome: welcome() })
-            commit('SET_AVATAR', info.avatar || '/avatar2.jpg')
+            commit('SET_AVATAR', info.avatar || '/brand-mark.png')
             commit('SET_ROLES', DESKTOP_ROLE)
             storage.set(USER_INFO, info, new Date().getTime() + 7 * 24 * 60 * 60 * 1000)
             storage.set(USER_ROLES, DESKTOP_ROLE, new Date().getTime() + 7 * 24 * 60 * 60 * 1000)

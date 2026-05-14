@@ -242,6 +242,7 @@ export default {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+  color: #0f8f63;
 }
 
 .setting-drawer-title {

@@ -8,7 +8,7 @@ CREATE TABLE IF NOT EXISTS zhiyiquant_users (
     password_hash TEXT NOT NULL,
     email TEXT DEFAULT '',
     nickname TEXT DEFAULT '',
-    avatar TEXT DEFAULT '/avatar2.jpg',
+    avatar TEXT DEFAULT '/brand-mark.png',
     notification_settings TEXT DEFAULT '{}',
     last_login_at TIMESTAMP,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,

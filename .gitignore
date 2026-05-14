@@ -25,6 +25,12 @@ backend_api_python/.env.*
 zhiyiquant_vue/node_modules/
 zhiyiquant_vue/dist/
 
+web_platform/node_modules/
+web_platform/dist/
+web_platform/data/*.json
+web_platform/.playwright-cli/
+web_platform/output/
+
 src-tauri/target/
 src-tauri/binaries/*.exe
 src-tauri/binaries/*.app

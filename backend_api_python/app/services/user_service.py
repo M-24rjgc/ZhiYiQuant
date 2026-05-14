@@ -70,7 +70,7 @@ class UserService:
                     self.hash_password(password),
                     email,
                     nickname,
-                    "/avatar2.jpg",
+                    "/brand-mark.png",
                     "{}",
                 ),
             )
@@ -133,7 +133,7 @@ class UserService:
     def update_profile(self, user_id: int, data: dict[str, Any]) -> bool:
         nickname = (data.get("nickname") or "").strip()
         email = (data.get("email") or "").strip()
-        avatar = (data.get("avatar") or "/avatar2.jpg").strip() or "/avatar2.jpg"
+        avatar = (data.get("avatar") or "/brand-mark.png").strip() or "/brand-mark.png"
 
         with get_db_connection() as db:
             cur = db.cursor()

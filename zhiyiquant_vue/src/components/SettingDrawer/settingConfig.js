@@ -7,6 +7,9 @@ import i18n from '@/locales'
 const getColorList = () => {
   return [
     {
+      key: i18n.t('app.setting.themecolor.green'), color: '#0F8F63'
+    },
+    {
       key: i18n.t('app.setting.themecolor.dust'), color: '#F5222D'
     },
     {
@@ -16,19 +19,16 @@ const getColorList = () => {
       key: i18n.t('app.setting.themecolor.sunset'), color: '#FAAD14'
     },
     {
-      key: i18n.t('app.setting.themecolor.cyan'), color: '#13C2C2'
+      key: i18n.t('app.setting.themecolor.cyan'), color: '#008D72'
     },
     {
-      key: i18n.t('app.setting.themecolor.green'), color: '#52C41A'
+      key: i18n.t('app.setting.themecolor.daybreak'), color: '#B91C1C'
     },
     {
-      key: i18n.t('app.setting.themecolor.daybreak'), color: '#1890FF'
+      key: i18n.t('app.setting.themecolor.geekblue'), color: '#D97706'
     },
     {
-      key: i18n.t('app.setting.themecolor.geekblue'), color: '#2F54EB'
-    },
-    {
-      key: i18n.t('app.setting.themecolor.purple'), color: '#722ED1'
+      key: i18n.t('app.setting.themecolor.purple'), color: '#6B3F16'
     }
   ]
 }

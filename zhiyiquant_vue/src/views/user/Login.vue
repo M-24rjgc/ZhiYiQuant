@@ -202,10 +202,12 @@ export default {
 }
 
 .brand-logo-full {
-  width: 100%;
-  max-width: 392px;
-  height: auto;
+  width: 280px;
+  max-width: 72%;
+  aspect-ratio: 1;
+  object-fit: contain;
   margin-top: 18px;
+  filter: drop-shadow(0 22px 44px rgba(142, 28, 26, 0.18));
 }
 
 .brand-tags {

@@ -35,7 +35,7 @@ def update_profile():
     data = {
         "nickname": payload.get("nickname") or "",
         "email": payload.get("email") or "",
-        "avatar": payload.get("avatar") or "/avatar2.jpg",
+        "avatar": payload.get("avatar") or "/brand-mark.png",
     }
     success = get_user_service().update_profile(int(g.user_id), data)
     status = 200 if success else 400

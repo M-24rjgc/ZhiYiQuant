@@ -2,6 +2,8 @@
 
 智弈量化是一个以 `Tauri 2` 为桌面主框架的本地优先量化工作台。
 
+本仓库已新增独立的 `Web 生态平台` 原型，用于承载策略资产市场、研究论坛、资源库与桌面端资产桥接。桌面端继续负责本地研究、回测和交易执行，Web 端负责协作、分发、审核、评分和非敏感元数据同步。
+
 V1 版本只面向单人本地使用，核心工作流包括：
 
 - 行情搜索、自选、图表与技术分析
@@ -25,6 +27,7 @@ ZhiYiQuant/
 ├─ src-tauri/          # Tauri 2 桌面宿主
 ├─ zhiyiquant_vue/     # 桌面前端
 ├─ backend_api_python/ # 本地 Python 引擎
+├─ web_platform/       # Web 生态平台原型
 └─ docs/               # V1 文档与 V2 规划
 ```
 
@@ -40,6 +43,17 @@ npm run serve
 cd src-tauri
 cargo tauri dev
 ```
+
+### Web 生态平台
+
+```bash
+cd web_platform
+npm install
+npm run dev
+```
+
+- Web：http://127.0.0.1:5174
+- API：http://127.0.0.1:5057
 
 ## 打包 Windows 安装包
 

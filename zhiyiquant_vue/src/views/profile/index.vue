@@ -12,7 +12,7 @@
       <a-col :xs="24" :lg="8">
         <a-card :bordered="false" class="profile-summary">
           <div class="summary-avatar">
-            <a-avatar :size="92" :src="profile.avatar || '/avatar2.jpg'" />
+            <a-avatar :size="92" :src="profile.avatar || '/brand-mark.png'" />
           </div>
           <h3>{{ profile.nickname || profile.username || 'Owner' }}</h3>
           <p>{{ profile.email || '本地桌面账户' }}</p>
